@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brian Murai Njeri | Portfolio</title>
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+  <!-- HEADER & NAVBAR -->
+  <header>
+    <a href="#home" class="logo">BM<span>.</span></a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <aside class="social-dock" aria-label="Social links">
+    <a href="https://github.com/muraijnr" target="_blank" rel="noopener noreferrer">GH</a>
+    <a href="https://linkedin.com/in/njeri-brian" target="_blank" rel="noopener noreferrer">IN</a>
+    <a href="#contact">MAIL</a>
+  </aside>
+
+  <main>
+
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">NAIROBI, KENYA</p>
+        <h1>Brian Murai Njeri</h1>
+        <p class="role">Software Engineering Student &amp; SOC Analyst</p>
+        <p>
+          I build clean web interfaces, work inside Linux environments, and study how systems work and how to secure them.
+        </p>
+        <div class="buttons">
+          <a href="#contact" class="btn btn-primary">Let&rsquo;s Talk</a>
+          <a href="docs/brian_cv.pdf" download class="btn btn-outline">Download CV</a>
+        </div>
+      </div>
+
+
+      <img src="images/profile.jpeg" alt="Brian Murai Njeri" class="profile-img">
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="card">
+        <p>
+          My name is <strong>Brian Murai Njeri</strong>. I am a software engineering student at Moringa School with a background in chemical engineering and active experience as a SOC Analyst based in Kenya.
+        </p>
+        <p>
+          My technical interests sit at the overlap of web development, Linux administration, threat analysis, and offensive security.
+        </p>
+      </div>
+
+
+      <div class="row">
+        <div class="card">
+          <h3>Hobbies</h3>
+          <ul>
+            <li>Playing chess</li>
+            <li>Football and motorsport</li>
+            <li>Calisthenics</li>
+            <li>Reading</li>
+          </ul>
+        </div>
+
+
+        <div class="card">
+          <h3>Top 3 Goals</h3>
+          <ol>
+            <li>Master software engineering fundamentals</li>
+            <li>Build and ship useful, secure applications</li>
+            <li>Earn industry cybersecurity certifications</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+    <section id="skills">
+      <h2>Skills</h2>
+
+
+      <div class="row">
+        <div class="card">
+          <h3>Cybersecurity &amp; Linux</h3>
+          <ul class="tags">
+            <li>SOC Monitoring</li>
+            <li>Log &amp; Alert Triage</li>
+            <li>Threat Analysis</li>
+            <li>Penetration Testing Basics</li>
+            <li>Ubuntu &amp; Kali Linux</li>
+            <li>Bash / CLI</li>
+          </ul>
+        </div>
+
+
+        <div class="card">
+          <h3>Software Development</h3>
+          <ul class="tags">
+            <li>HTML5</li>
+            <li>C Programming</li>
+            <li>Java</li>
+            <li>Git &amp; GitHub</li>
+            <li>Responsive Design</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- PROJECTS & LABS SECTION -->
+    <section id="projects">
+      <h2>Projects &amp; Labs</h2>
+
+
+      <div class="row">
+        <article class="card">
+          <h3>Linux Auth &amp; Log Triage Lab</h3>
+          <p>
+            Practiced inspecting Linux authentication logs, active ports, and user permissions to spot brute-force attempts and write clear analyst summaries.
+          </p>
+          <p class="tech">Linux &middot; SOC Triage &middot; Log Analysis</p>
+        </article>
+
+
+        <article class="card">
+          <h3>Personal Portfolio</h3>
+          <p>
+            Wireframed on paper and coded from scratch without frameworks using semantic HTML5, CSS Flexbox, custom properties, and responsive layouts.
+          </p>
+          <p class="tech">HTML5 &middot; CSS3 &middot; GitHub Pages</p>
+        </article>
+
+
+        <article class="card">
+          <h3>C &amp; Java Console Exercises</h3>
+          <p>
+            A growing set of command-line drills focused on control flow, input validation, and writing clean, predictable code.
+          </p>
+          <p class="tech">C &middot; Java &middot; Problem Solving</p>
+        </article>
+      </div>
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <p class="section-intro">
+        Open to collaboration, junior engineering projects, and cybersecurity discussions.
+      </p>
+
+
+      <form class="card" action="#" method="post">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required>
+
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+
+        <label for="subject">Subject</label>
+        <select id="subject" name="subject" required>
+          <option value="" disabled selected>Select a subject</option>
+          <option value="project">Project Inquiry</option>
+          <option value="collaboration">Collaboration</option>
+          <option value="security">Cybersecurity / SOC</option>
+          <option value="general">General Message</option>
+        </select>
+
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+
+
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+
+
+      <div class="social-links">
+        <a href="https://github.com/muraijnr" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/njeri-brian" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </section>
+
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 Brian Murai Njeri</p>
+    <a href="#home">Back to top &uarr;</a>
+  </footer>
+
+
+</body>
+</html>
